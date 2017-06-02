@@ -7,4 +7,4 @@ This will be a collection of manuals, information and other stuff, which fits a 
 - [GnuGP][GPG-manual] personal quick reference
 
 
-[GPG-manual]: https://github.com/hringriin/dotfiles/wiki/gnupg.md "GnuPG Manual"
+[GPG-manual]: https://github.com/hringriin/dotfiles/wiki/gnupg "GnuPG Manual"
