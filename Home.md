@@ -4,7 +4,9 @@ This will be a collection of manuals, information and other stuff, which fits a 
 
 ## Manuals
 
+- [Gnome Manual Duplex][gnomemanualduplex]: print two sided manual duplex from Linux
 - [GnuGP][GPG-manual] personal quick reference
 
 
+[gnomemanualduplex]: https://github.com/hringriin/dotfiles/wiki/gnomemanualduplex "Gnome Manual Duplex"
 [GPG-manual]: https://github.com/hringriin/dotfiles/wiki/gnupg "GnuPG Manual"
