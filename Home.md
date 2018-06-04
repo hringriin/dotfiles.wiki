@@ -5,9 +5,9 @@ This will be a collection of manuals, information and other stuff, which fits a 
 ## Manuals
 
 - [Disk Usage Analyzer](baobab): check disk usage
-- [Pacman](pacman): Important commands
 - [Gnome Manual Duplex](gnomemanualduplex)
 - [GnuPG](gnupg): personal quick reference
+- [Pacman](pacman): Important commands
 
 ## [Mutt](Mutt)
 
