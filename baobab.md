@@ -2,4 +2,4 @@
 
 # Command
 
-`baobab`
+Start *Disk Usage Analyzer* with `baobab`
