@@ -8,3 +8,7 @@ This will be a collection of manuals, information and other stuff, which fits a 
 - [Pacman](pacman): Important commands
 - [Gnome Manual Duplex](gnomemanualduplex)
 - [GnuPG](gnupg): personal quick reference
+
+## [Mutt](Mutt)
+
+## [Vim](Vim)
