@@ -2,4 +2,4 @@
 
 ## Command
 
-`gnome-manual-duplex`
+To print manual duplex use `gnome-manual-duplex`
