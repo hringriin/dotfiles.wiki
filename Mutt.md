@@ -21,6 +21,10 @@ next hit `;f`. The following is self-explanatory.
 | `<SHIFT> + b`                     | Toggle sidebar on/off                                                                  |
 | `<CONTROL> + n` , `<CONTROL> + p` | Move selection in sidebar *up* and *down*                                              |
 | `<CONTROL> + o`                   | Select in sidebar                                                                      |
+| `<F3>`                            | Scroll one page up in sidebare                                                         |
+| `<F4>`                            | Scroll one page down in sidebar                                                        |
+| `<F5>`                            | select next mailbox with new/unread mails in sidebar                                   |
+| `<F6>`                            | select previous mailbox with new/unread mails in sidebar                               |
 | `h`                               | show mail header(s)                                                                    |
 | `m`                               | write new mail                                                                         |
 | `r`                               | reply                                                                                  |
