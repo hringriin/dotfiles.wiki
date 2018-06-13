@@ -9,6 +9,7 @@ If there are bash commands written with curly braces, that means that there is s
 ## Commands
 
 | Command                                                                  | Description                                                           |
+|--------------------------------------------------------------------------|-----------------------------------------------------------------------|
 | `gpg --full-gen-key`                                                     | create a new pair of keys, alternative ciphers with `--expert` option |
 | `gpg --list-keys`                                                        |                                                                       |
 | `gpg --list-secret-keys`                                                 |                                                                       |

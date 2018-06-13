@@ -2,13 +2,32 @@
 
 This will be a collection of manuals, information and other stuff, which fits a wiki.
 
-## Manuals
+## Disk Usage Analyzer
 
-- [Disk Usage Analyzer](baobab): check disk usage
-- [Gnome Manual Duplex](gnomemanualduplex)
-- [GnuPG](gnupg): personal quick reference
-- [Pacman](pacman): Important commands
+### Command
+
+Start *Disk Usage Analyzer* with `baobab`
+
+## Gnome Manual Duplex
+
+Print two-sided
+
+### Command
+
+To print manual duplex use `gnome-manual-duplex`
+
+## [GnuPG](gnupg)
+
+Personal quick reference
+
+## [Pacman](pacman)
+
+Important commands
 
 ## [Mutt](Mutt)
 
+Shortcuts, information, ...
+
 ## [Vim](Vim)
+
+Shortcuts, information, ...
