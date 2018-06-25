@@ -24,6 +24,10 @@ Personal quick reference
 
 Important commands
 
+## Tider
+
+Time tracking tool. Start with `tider`, reload with `tider call reload`.
+
 ## [Mutt](Mutt)
 
 Shortcuts, information, ...
