@@ -16,6 +16,8 @@ Print two-sided
 
 To print manual duplex use `gnome-manual-duplex`
 
+## [Games](Games)
+
 ## [GnuPG](gnupg)
 
 Personal quick reference
