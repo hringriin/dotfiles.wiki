@@ -46,3 +46,7 @@ next hit `;f`. The following is self-explanatory.
 | `f`                               | forward a messagge                                                                     |
 | `<SHIFT> + f`                     | flag message                                                                           |
 | `\`                               | toggle search pattern coloring while reading a mail                                    |
+
+## Random notes
+
+- `:%!sort -n -k 3` for sorting 
