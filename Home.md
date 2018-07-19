@@ -22,6 +22,8 @@ To print manual duplex use `gnome-manual-duplex`
 
 Personal quick reference
 
+## [Misc](Misc)
+
 ## [Pacman](pacman)
 
 Important commands
