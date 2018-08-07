@@ -8,20 +8,21 @@ If there are bash commands written with curly braces, that means that there is s
 
 ## Commands
 
-| Command                                                                  | Description                                                           |
-|--------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| `gpg --full-gen-key`                                                     | create a new pair of keys, alternative ciphers with `--expert` option |
-| `gpg --list-keys`                                                        |                                                                       |
-| `gpg --list-secret-keys`                                                 |                                                                       |
-| `gpg --output {public.key} --armor --export {user-id}`                   |                                                                       |
-| `gpg --output {public.key} --armor --export {user-id} --no-emit-version` | add this to prevent printing version number to file                   |
-| `gpg --import public.key`                                                |                                                                       |
-| `gpg --keyserver {pgp.mit.edu} --send-keys {user-id}`                    | send keys with id `{user-id}` to server                               |
-| `gpg --search-keys {user-id}`                                            | search for information without downloading key                        |
-| `gpg --recv-keys {key-id}`                                               | doenload key with id `{key-id}`                                       |
-| `gpg --export-secret-keys --armor {user-id} > {privkey.asc}`             | export private key to file                                            |
-| `gpg --import privkey.asc`                                               | import a (private) key (backup)                                       |
-| `gpg --edit-key {user-id}`                                               | edit key                                                              |
+| Command                                                                  | Description                                                                       |
+|--------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+| `gpg --full-gen-key`                                                     | create a new pair of keys, alternative ciphers with `--expert` option             |
+| `gpg --list-keys`                                                        |                                                                                   |
+| `gpg --list-secret-keys`                                                 |                                                                                   |
+| `gpg --output {public.key} --armor --export {user-id}`                   |                                                                                   |
+| `gpg --output {public.key} --armor --export {user-id} --no-emit-version` | add this to prevent printing version number to file                               |
+| `gpg --import public.key`                                                |                                                                                   |
+| `gpg --keyserver {pgp.mit.edu} --send-keys {user-id}`                    | send keys with id `{user-id}` to server                                           |
+| `gpg --search-keys {user-id}`                                            | search for information without downloading key                                    |
+| `gpg --recv-keys {key-id}`                                               | doenload key with id `{key-id}`                                                   |
+| `gpg --export-secret-keys --armor {user-id} > {privkey.asc}`             | export private key to file                                                        |
+| `gpg --import privkey.asc`                                               | import a (private) key (backup)                                                   |
+| `gpg --edit-key {user-id}`                                               | edit key                                                                          |
+| `gpg --refresh-keys`                                                     | Request updates from a keyserver for keys that already exist on the local keyring |
 
 
 [archlinux]: https://wiki.archlinux.org/index.php/GnuPG "GnuPG: Arch Wiki"
