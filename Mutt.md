@@ -1,5 +1,40 @@
 # Mutt
 
+## Installing on Ubuntu/Debian
+
+If you're really that stupid or in need to install mutt on Ubuntu/Debian, make sure that the following packages are installed
+
+- `openssl`
+- `gdbm` (preferably from source and >=1.17)
+
+### Install gdbm
+
+Download the tarball from gnu.org, unpack it und run `./configure && make && sudo make install`
+
+### Install isync/mbsync
+
+Download the tarball from source forge, unpack it and run `./configure --with-ssl`
+
+### Install mutt
+
+After `gdbm` was installed, download the mutt-sources from the mutt.org ftp server, unpack it and run:
+
+```
+./configure \
+    --enable-sidebar \
+    --enable-imap \
+    --with-ssl \
+    --enable-debug \
+    --enable-smtp \
+    --enable-pgp \
+    --enable-hcache \
+    --with-gdbm
+```
+
+### Libraries
+
+If updating libraries was necessary (`gdbm`), you need to run `sudo ldconfig` afterwards.
+
 ## Forwarding Attachments
 
 Go to the list of attachments and tag every attachmant you want to forward,
