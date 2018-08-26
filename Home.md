@@ -30,6 +30,8 @@ Personal quick reference
 
 Important commands
 
+## [Qutebrowser](Qutebrowser)
+
 ## Tider
 
 Time tracking tool. Start with `tider`, reload with `tider call reload`.
