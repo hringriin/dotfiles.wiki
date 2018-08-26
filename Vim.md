@@ -4,6 +4,10 @@
 
 `vim -p file1.txt file2.txt file3.txt`
 
+## Spell check
+
+To enable spelling in two languages (for instance English and German), add `set spelllang=en,de` into your ~/.vimrc
+
 ## Reference by [okraits](http://www.okraits.de/), adapted by hringriin
 
 | Modes                 |              |
@@ -136,10 +140,16 @@
 | Close window         | `ctrl+w c`         |
 
 
-| Spell check              |      |
-|--------------------------|------|
-| find next error          | `]s` |
-| like above but backwards | `[s` |
+| Spell check                 |           |
+|-----------------------------|-----------|
+| find next error             | `]s`      |
+| like above but backwards    | `[s`      |
+| spelling suggestions        | `z=`      |
+| spelling good, add          | `zg`      |
+| spelling good, session      | `zG`      |
+| spelling wrong, add         | `zw`      |
+| spelling wrong, session     | `zW`      |
+| spelling repeat all in file | `:spellr` |
 
 
 | Open/Save/Quit                                            |                 |
