@@ -30,6 +30,10 @@ Personal quick reference
 
 Important commands
 
+## [pdfpc](pdfpc)
+
+Presentation of PDFs
+
 ## [Qutebrowser](Qutebrowser)
 
 ## Tider
