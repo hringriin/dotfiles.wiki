@@ -40,6 +40,10 @@ Presentation of PDFs
 
 Time tracking tool. Start with `tider`, reload with `tider call reload`.
 
+## Units
+
+Conversion tool
+
 ## [Mutt](Mutt)
 
 Shortcuts, information, ...
