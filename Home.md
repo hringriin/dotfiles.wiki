@@ -22,6 +22,8 @@ To print manual duplex use `gnome-manual-duplex`
 
 Personal quick reference
 
+## [HDDs](HDDs)
+
 ## [LaTeX](LaTeX)
 
 ## [Misc](Misc)
