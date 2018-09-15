@@ -6,9 +6,35 @@
 
 ## Spell check
 
-To enable spelling in two languages (for instance English and German), add `set spelllang=en,de` into your ~/.vimrc
+To enable spelling in two languages (for instance English and German), add `set
+spelllang=en,de` into your ~/.vimrc
 
-## Reference by [okraits](http://www.okraits.de/), adapted by hringriin
+## Finding files
+
+Type `:ls` to see all open(ed) buffers. Open them with `:b <FN>` where `<FN>`
+is a complete filename or only a unique part of it.
+
+## Completion
+
+- `^x^n` for JUST this file
+- `^x^f` for filenames (works with path trick!)
+- `^x^]` for tags only
+- `^n` for anything specified by the 'complete' option
+- `^x^l` complete a whole line
+- `^n` and `^p` to go back and forth in the suggestion list
+
+## Read
+
+Read from files into current buffer with `:read`. The Option `:-1read` sets line minus 1.
+
+## Registers
+
+While in `insert`-mode, type `^r` and hit the name of any register to input its
+content and return back to insert mode.
+
+You can also do math, type `^r=40*20` and it will input `800`.
+
+## Reference by [okraits](http://www.okraits.de/), adapted by [hringriin](https://github.com/hringriin)
 
 | Modes                 |              |
 |-----------------------|--------------|
