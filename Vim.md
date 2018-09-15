@@ -18,27 +18,42 @@ To enable spelling in two languages (for instance English and German), add `set 
 | append (end of line)  | `A`          |
 | visual (char-based)   | `v`          |
 | visual (line-based)   | `V`          |
-| visual (block-based)  | `ctrl + v`   |
+| visual (block-based)  | `^v`         |
 | command               | `:<command>` |
 
 
-| Motions (Navigation)      |              |
-|---------------------------|--------------|
-| Left/Right/Up/Down        | `h/l/k/j`    |
-| Page Down/Up              | `ctrl + d/u` |
-| Next/prev line in history | `ctrl + i/o` |
-| First line of file        | `gg`         |
-| Last line of file         | `G`          |
-| Top of the window         | `H`          |
-| Middle of the window      | `M`          |
-| Bottom of the window      | `L`          |
-| Next begin of a word      | `w`          |
-| Next end of a word        | `e`          |
-| Prev begin of a word      | `b`          |
-| Begin of current line     | `0`          |
-| End of current line       | `$`          |
-| Move to <char>            | `f<char>`    |
-| Move before <char>        | `t<char>`    |
+| Motions (Navigation)                             |                      |
+|--------------------------------------------------|----------------------|
+| Left/Right/Up/Down                               | `h`, `l`, `k`, `j`   |
+| 1/1 Page Down/Up                                 | `^f` or `^b`         |
+| 1/2 Page Down/Up                                 | `^d` or `^u`         |
+| Next/Previous  line in history                   | `^i` or `^o`         |
+| First line of file                               | `gg`                 |
+| Last line of file                                | `G`                  |
+| jump to line of file                             | e.g. `21gg` or `18G` |
+| Top (high) of the window                         | `H`                  |
+| Middle (middle) of the window                    | `M`                  |
+| Bottom (low) of the window                       | `L`                  |
+| Center current line                              | `zz` or `z.`         |
+| Top current line                                 | `zt`                 |
+| move text up but keep cursor on line             | `^e`                 |
+| move text down but keep cursor on line           | `^y`                 |
+| Bottom current line                              | `zb`                 |
+| Next begin of a word                             | `w`                  |
+| Next begin of a big word                         | `W`                  |
+| Next end of a word                               | `e`                  |
+| Next end of a big word                           | `E`                  |
+| Begin of a previous word                         | `b`                  |
+| Begin of a previous big word                     | `B`                  |
+| Begin of current line                            | `0`                  |
+| End of current line                              | `$`                  |
+| Move to next occurrence of <char>                | `f<char>`            |
+| Move before next occurrence of <char>            | `t<char>`            |
+| Move to previous occurrence of <char>            | `F<char>`            |
+| Move before previous occurrence of <char>        | `T<char>`            |
+| Repeat previous `t` or `f` command               | `;`                  |
+| Repeat previous `t` or `f` command but backwards | `,`                  |
+| Move to 42% of a file                            | `42%`                |
 
 
 | Operators       |             |
@@ -56,15 +71,22 @@ To enable spelling in two languages (for instance English and German), add `set 
 | New line below  | `o`         |
 
 
-| Combinations  <operator> <count> <motion> |         |
-|-------------------------------------------|---------|
-| Copy 4 words                              | `4yw`   |
-| Copy 4 lines                              | `4yy`   |
-| Change word                               | `cw`    |
-| Change til end of word                    | `ce`    |
-| Delete 4 words                            | `4dw`   |
-| Delete 4 lines                            | `4dd`   |
-| Delete lines x to y                       | `x,y d` |
+| Marks                                       |              |
+|---------------------------------------------|--------------|
+| set mark to register `m` or `a`             | `mm` or `ma` |
+| go to mark in register `m` or `a`           | ``m` or ``a` |
+| jump to the position before the latest jump | `''`         |
+
+| Combinations  <operator> <count> <motion> |       |
+|-------------------------------------------|-------|
+| Copy 4 words                              | `4yw` |
+| Copy 4 big words                          | `4yW` |
+| Copy 4 lines                              | `4yy` |
+| Change word                               | `cw`  |
+| Change til end of word                    | `ce`  |
+| Delete 4 words                            | `4dw` |
+| Delete 4 lines                            | `4dd` |
+%%| Delete lines x to y                       | `x,y d` |
 
 
 
@@ -72,72 +94,75 @@ To enable spelling in two languages (for instance English and German), add `set 
 |----------------------------|------------|
 | indent 3 times             | `3>`       |
 | unindent 3 times           | `3<`       |
-| autoindent selection       | `=`        |
+| auto indent selection      | `=`        |
 | convert all spaces to tabs | `:%retab!` |
 | wrap line(s)               | `gq`       |
-|                            |            |
-| undo                       | `u`        |
-| undo line                  | `u`        |
-| redo                       | `ctrl + r` |
 
 
-| Search                      |                                             |
-|-----------------------------|---------------------------------------------|
-| Search forward              | `/bla enter`                                |
-| Search backwards            | `?bla enter`                                |
-| Next/prev hit               | `n/N`                                       |
-| Next match of current word  | `*`                                         |
-| Prev match of current word  | `#`                                         |
-| Local declaration of word   | `gd`                                        |
-| Global declaration of word  | `gD`                                        |
-| Go to corresponding bracket | `%`                                         |
-| Search recursive in files   | `:grep -R 'searchterm' path/to/look/below/` |
-| Open quickfix list          | `:copen`                                    |
-| Next quickfix hit           | `:cn`                                       |
-| Prev quickfix hit           | `:cp`                                       |
-| Close quickfix list         | `:cclose`                                   |
-| Search & Replace            | `:%s/searchterm/replacement/gc`             |
-|                             | `g = replace all hits in current line`      |
-|                             | `% = replace all hits in current file`      |
-|                             | `c = confirm each hit`                      |
+| Undo      |      |
+|-----------|------|
+| undo      | `u`  |
+| undo line | `u`  |
+| redo      | `^r` |
 
 
-| Tags/Taglist     |            |
+| Search                         |                                             |
+|--------------------------------|---------------------------------------------|
+| Search forward                 | `/bla enter`                                |
+| Search backwards               | `?bla enter`                                |
+| Next/Previous hit              | `n`, `N`                                    |
+| Next match of current word     | `*`                                         |
+| Previous match of current word | `#`                                         |
+| Local declaration of word      | `gd`                                        |
+| Global declaration of word     | `gD`                                        |
+| Go to corresponding bracket    | `%`                                         |
+| Search recursive in files      | `:grep -R 'searchterm' path/to/look/below/` |
+| Open quick fix list            | `:copen`                                    |
+| Next quick fix hit             | `:cn`                                       |
+| Previous quick fix hit         | `:cp`                                       |
+| Close quick fix list           | `:cclose`                                   |
+| Search & Replace               | `:%s/searchterm/replacement/gc`             |
+|                                | `g = replace all hits in current line`      |
+|                                | `% = replace all hits in current file`      |
+|                                | `c = confirm each hit`                      |
+
+
+| Tags / Tag list  |            |
 |------------------|------------|
-| Go to definition | `ctrl + ]` |
+| Go to definition | `^]`       |
 | Go to definition | `:ta name` |
-| Go back          | `ctrl + t` |
+| Go back          | `^t`       |
 | next section     | `]]`       |
 | next method      | `]m`       |
 
 
-| Autocomplete |            |
-|--------------|------------|
-| Match next   | `ctrl + n` |
-| Match prev   | `ctrl + p` |
+| Auto complete  |      |
+|----------------|------|
+| Match next     | `^n` |
+| Match previous | `^p` |
 
 
 | Buffers              |        |
 |----------------------|--------|
 | List buffers         | `:ls`  |
 | Next buffer          | `:bn`  |
-| Prev buffer          | `:bp`  |
+| Previous buffer      | `:bp`  |
 | Buffer 3             | `:b 3` |
 | Delete buffer(close) | `:bd`  |
-| Wipeout buffer       | `:bw`  |
+| Wipe out buffer      | `:bw`  |
 
 
-| Windows              |                    |
-|----------------------|--------------------|
-| Horizontal Split     | `ctrl+w s`         |
-| Vertical Split       | `ctrl+w v`         |
-| Back to 1 window     | `ctrl+w o`         |
-| Move between windows | `ctrl+w cursorkey` |
-| Next window          | `ctrl+w w`         |
-| Expand size          | `ctrl+w +`         |
-| Shrink size          | `ctrl+w -`         |
-| Equalize size        | `ctrl+w =`         |
-| Close window         | `ctrl+w c`         |
+| Windows                              |                            |
+|--------------------------------------|----------------------------|
+| Vertical Split                       | `^wv`                      |
+| Horizontal Split                     | `^ws`                      |
+| Back to 1 window                     | `^wo`                      |
+| Move to window left, right, up, down | `^wh`, `^wl`, `^wk`, `^wj` |
+| Next window                          | `^ww`                      |
+| Expand size                          | `^w+`                      |
+| Shrink size                          | `^w-`                      |
+| Equalize size                        | `^w=`                      |
+| Close window                         | `^wc`                      |
 
 
 | Spell check                 |           |
@@ -174,18 +199,18 @@ To enable spelling in two languages (for instance English and German), add `set 
 | Run external | `:!<command>` |
 
 
-| File Explorer                                        |             |
-|------------------------------------------------------|-------------|
-| Filebrowser                                          | `:Explore`  |
-| Filebrowser Horizontal Split & Explore               | `:Hexplore` |
-| Filebrowser Left Explorer Toggle                     | `:Lexplore` |
-| Filebrowser Split & Explore current file's directory | `:Sexplore` |
-| Filebrowser Vertical Split & Explore                 | `:Vexplore` |
-| Filebrowser Tab & Explore                            | `:Texplore` |
-| Return to/from Explorer                              | `:Rexplore` |
+| File Explorer                                         |             |
+|-------------------------------------------------------|-------------|
+| File browser                                          | `:Explore`  |
+| File browser Horizontal Split & Explore               | `:Hexplore` |
+| File browser Left Explorer Toggle                     | `:Lexplore` |
+| File browser Split & Explore current file's directory | `:Sexplore` |
+| File browser Vertical Split & Explore                 | `:Vexplore` |
+| File browser Tab & Explore                            | `:Texplore` |
+| Return to/from Explorer                               | `:Rexplore` |
 
 
-| Misc                                          |                           |
-|-----------------------------------------------|---------------------------|
-| do any vim command and be back to insert mode | `CTRL + o` in insert mode |
-| skips through old files?                      | `CTRL + o` in normal mode |
+| Misc                                          |                     |
+|-----------------------------------------------|---------------------|
+| do any vim command and be back to insert mode | `^o` in insert mode |
+| skips through old files?                      | `^o` in normal mode |
