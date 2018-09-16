@@ -2,6 +2,17 @@
 
 This will be a collection of manuals, information and other stuff, which fits a wiki.
 
+## Bluetooth
+
+For Arch Linux, use the packages `bluez` and `bluez-utils` instead of `blueman`.
+
+To enable bluetooth, enter `bluetooth = on` in your shell, ensure, that the system service is running with
+`systemctl status bluetooth.service` then enter `bluetoothctl` in your shell and type `list` to list all available
+bluetooth adapters.
+
+Type `help` if you're lost or view [this](https://wiki.archlinux.org/index.php/bluetooth#Installation) article in the
+Arch wiki.
+
 ## Disk Usage Analyzer
 
 ### Command
