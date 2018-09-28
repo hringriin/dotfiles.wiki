@@ -104,7 +104,7 @@ A webbrowser with vim-like controls.
 
 | Page |                                                                |
 |------|----------------------------------------------------------------|
-| `gf` | View page source                                               |
+| `gf` | View page source code                                          |
 | `gu` | Navigate up in URL, meaning cutting the last /... from the url |
 | `gU` | Navigate up in URL in new tab                                  |
 
