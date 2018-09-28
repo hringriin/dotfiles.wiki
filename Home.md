@@ -39,7 +39,9 @@ Personal quick reference
 
 ## Markdown
 
-`mdp` is a markdown file presentation tool.
+### [mdp](mdp)
+
+### [Pandoc](Pandoc)
 
 ## [Misc](Misc)
 
