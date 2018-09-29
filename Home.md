@@ -13,6 +13,11 @@ bluetooth adapters.
 Type `help` if you're lost or view [this](https://wiki.archlinux.org/index.php/bluetooth#Installation) article in the
 Arch wiki.
 
+## Comic Book
+
+Do `zip -u <comic-book>.cbz </path/to/image/file.{gif,jpg,jpeg,png}` to achieve
+a comic book, readable by `evince` or `zathura`.
+
 ## Disk Usage Analyzer
 
 ### Command
