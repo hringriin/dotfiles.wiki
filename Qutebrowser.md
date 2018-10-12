@@ -234,3 +234,9 @@ A webbrowser with vim-like controls.
 | `wi`             | Open web inspector |
 | `gd`             | Download page      |
 | `ad`             | Cancel download    |
+
+
+| Custom Commands |                                      |
+|-----------------|--------------------------------------|
+| `YT`            | open the current website in mpv      |
+| `YS`            | as `YT`, but adds it to task-spooler |
