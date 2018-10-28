@@ -60,6 +60,8 @@ Presentation of PDFs
 
 ## [Qutebrowser](Qutebrowser)
 
+## [Terminal (Framebuffer)](Terminal)
+
 ## Tider
 
 Time tracking tool. Start with `tider`, reload with `tider call reload`.
