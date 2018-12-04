@@ -1,10 +1,14 @@
 # GnuPG (GPG)
 
-Due to the fact, that I am mostly using [Arch Linux][archlinux], I refer to the Arch Linux wiki or other sources regarding Arch Linux.
+Due to the fact, that I am mostly using [Arch Linux][archlinux], I refer to the
+Arch Linux wiki or other sources regarding Arch Linux.
 
 ## General information
 
-If there are bash commands written with curly braces, that means that there is some information to put by the user itself, if not marked otherwise.
+If there are bash commands written with curly braces, that means that there is
+some information to put by the user itself, if not marked otherwise.
+
+You **cannot delete anything** from keyservers.
 
 ## Commands
 
@@ -23,6 +27,8 @@ If there are bash commands written with curly braces, that means that there is s
 | `gpg --import privkey.asc`                                               | import a (private) key (backup)                                                   |
 | `gpg --edit-key {user-id}`                                               | edit key                                                                          |
 | `gpg --refresh-keys`                                                     | Request updates from a keyserver for keys that already exist on the local keyring |
+| `gpg --keyserver-options no-include-attributes --send-key xxxxxxx`       | Send your key to the (bad) keyserver                                              |
+|                                                                          |                                                                                   |
 
 
 [archlinux]: https://wiki.archlinux.org/index.php/GnuPG "GnuPG: Arch Wiki"
