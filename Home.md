@@ -13,6 +13,10 @@ bluetooth adapters.
 Type `help` if you're lost or view [this](https://wiki.archlinux.org/index.php/bluetooth#Installation) article in the
 Arch wiki.
 
+## CAD
+
+LibreCAD
+
 ## Comic Book
 
 Do `zip -u <comic-book>.cbz </path/to/image/file.{gif,jpg,jpeg,png}` to achieve
