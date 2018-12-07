@@ -82,6 +82,18 @@ You can also do math, type `^r=40*20` and it will input `800`.
 | Move to 42% of a file                            | `42%`                |
 
 
+| Folds                               |      |
+|-------------------------------------|------|
+| open fold under cursor              | `zo` |
+| close fold under cursor             | `zc` |
+| open fold under cursor recursively  | `zO` |
+| close fold under cursor recursively | `zC` |
+| open *all* folds                    | `zR` |
+| close *all* folds                   | `zM` |
+| reduce folding                      | `zr` |
+| fold more                           | `zm` |
+
+
 | Operators       |             |
 |-----------------|-------------|
 | Copy line       | `yy`        |
@@ -101,7 +113,9 @@ You can also do math, type `^r=40*20` and it will input `800`.
 |---------------------------------------------|--------------|
 | set mark to register `m` or `a`             | `mm` or `ma` |
 | go to mark in register `m` or `a`           | ``m` or ``a` |
+| go to mark in register `m` or `a`           | `'m` or `'a` |
 | jump to the position before the latest jump | `''`         |
+
 
 | Combinations  <operator> <count> <motion> |       |
 |-------------------------------------------|-------|
@@ -113,7 +127,6 @@ You can also do math, type `^r=40*20` and it will input `800`.
 | Delete 4 words                            | `4dw` |
 | Delete 4 lines                            | `4dd` |
 %%| Delete lines x to y                       | `x,y d` |
-
 
 
 | Indentation                |            |
