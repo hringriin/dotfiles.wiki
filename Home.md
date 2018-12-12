@@ -62,6 +62,8 @@ Important commands
 
 Presentation of PDFs
 
+## [PulseAudio](PulseAudio)
+
 ## [Qutebrowser](Qutebrowser)
 
 ## [Terminal (Framebuffer)](Terminal)
