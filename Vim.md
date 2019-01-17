@@ -25,7 +25,8 @@ is a complete filename or only a unique part of it.
 
 ## Read
 
-Read from files into current buffer with `:read`. The Option `:-1read` sets line minus 1.
+Read from files into current buffer with `:read`. The Option `:-1read` sets
+line minus 1.
 
 ## Registers
 

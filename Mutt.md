@@ -2,22 +2,26 @@
 
 ## Installing on Ubuntu/Debian
 
-If you're really that stupid or in need to install mutt on Ubuntu/Debian, make sure that the following packages are installed
+If you're really that stupid or in need to install mutt on Ubuntu/Debian, make
+sure that the following packages are installed
 
 - `openssl`
 - `gdbm` (preferably from source and >=1.17)
 
 ### Install gdbm
 
-Download the tarball from gnu.org, unpack it und run `./configure && make && sudo make install`
+Download the tarball from gnu.org, unpack it und run `./configure && make &&
+sudo make install`
 
 ### Install isync/mbsync
 
-Download the tarball from source forge, unpack it and run `./configure --with-ssl`
+Download the tarball from source forge, unpack it and run `./configure
+--with-ssl`
 
 ### Install mutt
 
-After `gdbm` was installed, download the mutt-sources from the mutt.org ftp server, unpack it and run:
+After `gdbm` was installed, download the mutt-sources from the mutt.org ftp
+server, unpack it and run:
 
 ```
 ./configure \
@@ -33,7 +37,8 @@ After `gdbm` was installed, download the mutt-sources from the mutt.org ftp serv
 
 ### Libraries
 
-If updating libraries was necessary (`gdbm`), you need to run `sudo ldconfig` afterwards.
+If updating libraries was necessary (`gdbm`), you need to run `sudo ldconfig`
+afterwards.
 
 ## Forwarding Attachments
 
@@ -121,8 +126,8 @@ patterns:
 ```
 
 Here is an example illustrating a complex search pattern. This pattern will
-select all messages which do not contain `mutt` in the `To` or `Cc` field
-and which are from `elkins`.
+select all messages which do not contain `mutt` in the `To` or `Cc` field and
+which are from `elkins`.
 
 ```
 !(~t mutt|~c mutt) ~f elkins
@@ -137,6 +142,6 @@ Limit to messages matching: `~d 20/1/95-31/10`
 
 If you omit the minimum (first) date, and just specify `-DD/MM/YY`, all
 messages before the given date will be selected. If you omit the maximum
-(second) date, and specify `DD/MM/YY-`, all messages after the given date
-will be selected. If you specify a single date with no dash (`-`), only
-messages sent on the given date will be selected.
+(second) date, and specify `DD/MM/YY-`, all messages after the given date will
+be selected. If you specify a single date with no dash (`-`), only messages
+sent on the given date will be selected.
