@@ -33,6 +33,11 @@ line minus 1.
 While in `insert`-mode, type `^r` and hit the name of any register to input its
 content and return back to insert mode.
 
+Example:  
+Type the some text, leave insert mode visually select what you typed and yank
+it into register a.
+Start a new line and start writing. After that, type `^ra`
+
 You can also do math, type `^r=40*20` and it will input `800`.
 
 ## Reference by [okraits](http://www.okraits.de/), adapted by [hringriin](https://github.com/hringriin)
@@ -83,6 +88,37 @@ You can also do math, type `^r=40*20` and it will input `800`.
 | Move to 42% of a file                            | `42%`                |
 
 
+| Increment / Decrement          |               |
+|--------------------------------|---------------|
+| Increment number by `1` or `n` | `^a` or `n^a` |
+| Decrement number by `1` or `n` | `^x` or `n^x` |
+
+This works with visual selections as well.  
+A useful macro for generating a numbered list:
+
+```vim
+% 1. Create the first list entry, make sure it starts with a number.
+
+% 2. start recording into register 'a'
+qa
+
+% 3. yank the entry
+Y
+
+% 4. put a acopy of the entry below the first one
+p
+
+% 5. increment the number
+^a
+
+% 6. stop recording
+q
+
+% 7. repeat the yank, put and increment <n> times
+n@a
+```
+
+
 | Folds                               |      |
 |-------------------------------------|------|
 | open fold under cursor              | `zo` |
@@ -130,13 +166,16 @@ You can also do math, type `^r=40*20` and it will input `800`.
 %%| Delete lines x to y                       | `x,y d` |
 
 
-| Indentation                |            |
-|----------------------------|------------|
-| indent 3 times             | `3>`       |
-| unindent 3 times           | `3<`       |
-| auto indent selection      | `=`        |
-| convert all spaces to tabs | `:%retab!` |
-| wrap line(s)               | `gq`       |
+| Indentation                                                              |            |
+|--------------------------------------------------------------------------|------------|
+| indent 3 times                                                           | `3>`       |
+| unindent 3 times                                                         | `3<`       |
+| auto indent selection                                                    | `=`        |
+| convert all spaces to tabs                                               | `:%retab!` |
+| wrap line(s)                                                             | `gq`       |
+| add one shiftwidth of indent to the current line while in insert mode    | `^t`       |
+| delete one shiftwidth of indent to the current line while in insert mode | `^d`       |
+| Delete all indent in the current line                                    | `0^d`      |
 
 
 | Undo      |      |
@@ -217,21 +256,25 @@ You can also do math, type `^r=40*20` and it will input `800`.
 | spelling repeat all in file | `:spellr` |
 
 
-| Open/Save/Quit                                            |                 |
-|-----------------------------------------------------------|-----------------|
-| Edit file                                                 | `:e test.txt`   |
-| Write (new) file                                          | `:w (test.txt)` |
-| Override                                                  | `:w!`           |
-| Write and quit                                            | `:wq`           |
-| Reload file                                               | `:e!`           |
-| Horizontal Split                                          | `vim -o *.cpp`  |
-| Vertical Split                                            | `vim -O *.cpp`  |
-| Horizontal Split                                          | `:sp test.txt`  |
-| Vertical Split                                            | `:vs test.txt`  |
-| Quit                                                      | `:q`            |
-| Quit all                                                  | `:qall`         |
-| Save modified buffers                                     | `:wall`         |
-| Save buffer only if modified, then exit (better than :wq) | `:x`            |
+| Open/Save/Quit                                                          |                 |
+|-------------------------------------------------------------------------|-----------------|
+| Edit file                                                               | `:e test.txt`   |
+| Write (new) file                                                        | `:w (test.txt)` |
+| Override                                                                | `:w!`           |
+| Write and quit                                                          | `:wq`           |
+| Reload file                                                             | `:e!`           |
+| Horizontal Split                                                        | `vim -o *.cpp`  |
+| Vertical Split                                                          | `vim -O *.cpp`  |
+| Horizontal Split                                                        | `:sp test.txt`  |
+| Vertical Split                                                          | `:vs test.txt`  |
+| Quit                                                                    | `:q`            |
+| Quit all                                                                | `:qall`         |
+| Save modified buffers                                                   | `:wall`         |
+| Save buffer only if modified, then exit (better than :wq)               | `:x`            |
+| Open file under cursor                                                  | `gf`            |
+| Open file under cursor at given line (example: ~/path/to/file:20)       | `gF`            |
+| Open file under cursor in new tab                                       | `^wgf`          |
+| Open file under cursor in new tab at given line (example: ~/p/t/f @ 20) | `^wgF`          |
 
 
 | Commands     |               |
