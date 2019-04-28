@@ -29,6 +29,10 @@ You **cannot delete anything** from keyservers.
 | `gpg --refresh-keys`                                                     | Request updates from a keyserver for keys that already exist on the local keyring                                                              |
 | `gpg --keyserver-options no-include-attributes --send-key xxxxxxx`       | Send your key to the (bad) keyserver                                                                                                           |
 | `gpg --detach-sign /path/to/file`                                        | Create a signature of a file. To verify use `gpg --verify /path/to/file.sig`, both the file and the signature need to be in the same directory |
+| `gpg -e file`                                                            | Encrypt a file to `file.gpg`                                                                                                                   |
+| `gpg -d file.gpg`                                                        | Decrypt a file to stdout                                                                                                                       |
+| `gpg -q --for-your-eyes-only --no-tty -d file.gpg`                       | Decrypt a file to stdout without unecessary output and with some precautions                                                                   |
+|                                                                          |                                                                                                                                                |
 
 
 [archlinux]: https://wiki.archlinux.org/index.php/GnuPG "GnuPG: Arch Wiki"
