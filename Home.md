@@ -8,10 +8,10 @@ wiki.
 For Arch Linux, use the packages `bluez` and `bluez-utils` instead of
 `blueman`.
 
-To enable bluetooth, enter `bluetooth = on` in your shell, ensure, that the
-system service is running with `systemctl status bluetooth.service` then enter
-`bluetoothctl` in your shell and type `list` to list all available bluetooth
-adapters.
+To enable bluetooth, enter `bluetooth on` (see `man bluetooth`) in your shell,
+ensure, that the system service is running with `systemctl status
+bluetooth.service` then enter `bluetoothctl` in your shell and type `list` to
+list all available bluetooth adapters.
 
 Type `help` if you're lost or view [this][bluetooth_archwiki] article in the
 Arch wiki.
